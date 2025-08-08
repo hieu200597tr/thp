@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THP Logistics</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        header { background: #0056b3; color: #fff; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { font-size: 24px; }
+        nav a { color: #fff; margin-left: 15px; text-decoration: none; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+
+        .hero { background: url('https://images.unsplash.com/photo-1581090124358-18be6f37b90d') center/cover no-repeat; height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+        .hero h2 { font-size: 40px; background: rgba(0,0,0,0.5); padding: 20px; border-radius: 10px; }
+
+        section { padding: 40px 20px; max-width: 1100px; margin: auto; }
+        h3 { text-align: center; margin-bottom: 20px; color: #0056b3; }
+
+        .services { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+        .service { background: #f4f4f4; padding: 20px; border-radius: 10px; flex: 1; min-width: 250px; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+        .service h4 { margin-bottom: 10px; color: #0056b3; }
+
+        footer { background: #333; color: white; text-align: center; padding: 15px; }
+        .contact { text-align: center; }
+        .contact p { margin: 5px 0; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>THP Logistics</h1>
+        <nav>
+            <a href="#about">Giới thiệu</a>
+            <a href="#services">Dịch vụ</a>
+            <a href="#contact">Liên hệ</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>Vận chuyển Việt - Trung Nhanh & An Toàn</h2>
+    </div>
+
+    <section id="about">
+        <h3>Về Chúng Tôi</h3>
+        <p style="text-align:center; max-width:800px; margin:auto;">
+            THP Logistics chuyên cung cấp dịch vụ vận chuyển tiểu ngạch, chính ngạch và thương mại điện tử Việt - Trung với uy tín và tốc độ hàng đầu.
+        </p>
+    </section>
+
+    <section id="services">
+        <h3>Dịch Vụ Của Chúng Tôi</h3>
+        <div class="services">
+            <div class="service">
+                <h4>Tiểu Ngạch</h4>
+                <p>Giải pháp nhanh chóng, tiết kiệm chi phí, phù hợp hàng lẻ.</p>
+            </div>
+            <div class="service">
+                <h4>Chính Ngạch</h4>
+                <p>Đảm bảo an toàn, đầy đủ chứng từ pháp lý.</p>
+            </div>
+            <div class="service">
+                <h4>Thương Mại Điện Tử</h4>
+                <p>Vận chuyển hàng TMĐT từ Trung Quốc về Việt Nam an toàn.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h3>Liên Hệ</h3>
+        <div class="contact">
+            <p>Email: contact@thplogistics.com</p>
+            <p>Hotline: 0909 123 456</p>
+            <p>Địa chỉ: Hà Nội, Việt Nam</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 THP Logistics. All rights reserved.
+    </footer>
+
+</body>
+</html>
